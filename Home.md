@@ -8,9 +8,9 @@ við slökktum á henni, aftengdum og héldum ræsitakkanum niður til að taka 
 
 Eftir það opnuðum við hlið tölvunar og tókum myndir af snúru tengingum sem viðmið til þess að hafa sem viðmið þegar við tengjum allt saman aftur. 
 
-fyrst aftengdum við og leistum aflgjafann, settum til hliðar allar skrúfur sem héldu honum föstum og tókum hann síðan varlega úr kassanum. Næst aftengdum við og leystum gagnageymsluna og lögðum hana til hliðar. þarnæst fjarlægðum við vinnsluminnið af móðurborðinu og tókum kælikerfið ofan af örgjörvanum. síðan aftengdum við móðurborðið, skrúfuðum það laust, settum það varlega úr kassanum og tókum örgjörvann af.
+Fyrst aftengdum við og leistum aflgjafann, settum til hliðar allar skrúfur sem héldu honum föstum og tókum hann síðan varlega úr kassanum. Næst aftengdum við og leystum gagnageymsluna og lögðum hana til hliðar. Þarnæst fjarlægðum við vinnsluminnið af móðurborðinu og tókum kælikerfið ofan af örgjörvanum. síðan aftengdum við móðurborðið, skrúfuðum það laust, settum það varlega úr kassanum og tókum örgjörvann af.
 
-við skráðum niður heiti allra partanna, módel og framleiðanda: 
+Við skráðum niður heiti allra partanna, módel og framleiðanda: 
 
 | Partur                 | Fjöldi | Heiti                                                      | Framleiðandi   |
 |------------------------|--------|------------------------------------------------------------|----------------|
@@ -25,7 +25,7 @@ Við samsetningu settum við fyrst aflgjafann, síðan móðurborðið og skrúf
 
 Við settum svo vinnsluminnið á móðurborðið, tengdum og skrúfuðum gagnageymsluna inn.
 
-síðan tengdum við utanáliggjandi takka, ljós og tengingar. Og síðast en ekki síst skorðuðum og gengum vel frá öllum snúrunum.
+Síðan tengdum við utanáliggjandi takka, ljós og tengingar. Og síðast en ekki síst skorðuðum og gengum vel frá öllum snúrunum.
 Hér fyrir neðan er fyrir og eftir mynd af öllum snúrum:
 
 Fyrir endursamsetningu:
