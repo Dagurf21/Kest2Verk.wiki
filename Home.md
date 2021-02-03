@@ -28,5 +28,10 @@ Settum Vinnsluminnið á móðurborðið, skrúfuðum harða diskinn inn, og sei
 Síðan var það næsta skref, að tengja allr snúrur eins og þær voru, ef ekki betur.
 Hér fyrir neð er fyrir og eftir mynd af öllum snúrum.
 
-Fyrir samsetningu:[before]
-Eftir Samsetningu:[after]
+Fyrir samsetningu:
+![fyrir][before]
+Eftir Samsetningu:
+![eftir][after]
+
+[before]: https://github.com/Dagurf21/Kest2Verk/blob/main/146062523_2915640742092450_2452761229421105842_n.jpg
+[after]: https://github.com/Dagurf21/Kest2Verk/blob/main/145816461_1789000201266418_5911236280441228445_n.jpg
