@@ -12,10 +12,21 @@ Tókum allar snúrur úr sambandi og skráðum niður hvað allt hét og hvaða 
 
 Tafla yfir alla hluti sem voru í tölvunni. 
 
+| Nafn Hluts            | Fjöldi | Heiti                                             | Framleiðandi  |
+|-----------------------|--------|---------------------------------------------------|---------------|
+| Vinnsluminni          | 2      | ripjawsX PS3 12800 4gb                            | Intel         |
+| Örgjörvi              | 1      | imc11 - 13 – 41 60 sr1pk 3,6 ghz vietman x450b698 | Intel         |
+| Vifta ofan á örgjörva | 1      | E97379-001   DC12v 0.17A                          | Intel         |
+| Harður Diskur         | 1      | SP silicon power 60gb sata3 ssd v70               | Silicon Power |
+| Aflgjafi              | 1      | swiching powr supply – LC420H-12                  | Intel         |
+| Móðurborð             | 1      | B85 anniversary                                   | ASROCK        |
 
-Ram: 2* ripjawsX PS3 12800 4gb*2 intel
-Data storage: SP silicon power 60gb sata3 ssd v70 
-Power supply: ATX swiching powr supply – LC420H-12
-Móður borð: ASROCK – B85 anniversary
-Cpu: imc11 – intel core 13 – 41 60    sr1pk 3,6 ghz    vietman   x450b698
-Cpu kæling: E97379-001   DC12v 0.17A,
+Til að byrja að setja hana saman settum við fyrst örgjörvann á eftir aðð hafa þrifið hann vel með pappír. Við settum "hrísgrjón" af hitaleiðandi kremi. Settum viftuna ofan á og skrúfuðum allar skrúfur sem þurfti.
+
+Settum Vinnsluminnið á móðurborðið, skrúfuðum harða diskinn inn, og seinast aflgjafann.
+
+Síðan var það næsta skref, að tengja allr snúrur eins og þær voru, ef ekki betur.
+Hér fyrir neð er fyrir og eftir mynd af öllum snúrum.
+
+Fyrir samsetningu:[before]
+Eftir Samsetningu:[after]
