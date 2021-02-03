@@ -1,6 +1,3 @@
-# Samsetning skýrsla
-
-
 # Netacad spurningar
 
 # 3.1.2.5 Lab - Search for Bios or UEFI Firmware updates 
@@ -176,7 +173,7 @@
 ## What information is listed in the Device Manager window? Why would you use it? listað öllum tengdum vélbúnað og driveum. þú notar þennan glugga til að uppfæra drivera.
 
 ## Browse through the menus displayed at the top of the Device Manager window. How would you install
-## driver software for an older device that may not be automatically recognized by the Windows operating system? þá væri hægt að finna tækið á netinu og finna þar nýja driverinn
+## driver software for an older device that may not be automatically recognized by the Windows operating system? þá væri hægt að finna tækið á netinu og ## finna þar nýja driverinn
 
 ## What additional information does Driver Details provide? driver provider, driver date, driver version, digital signer
 
@@ -197,7 +194,7 @@
 
 ## In Notepad, click File > Print. Record a listed printer below: microseft print to PDF og Microsoft xps Document writer
 
-# #What message did you receive? How would you fix this? "befor you can preform printer related tasks such as page setup or printing a document, you need to install a printer. do you want to install a printer now?", kveikja á print spooler service-inu
+## What message did you receive? How would you fix this? "befor you can preform printer related tasks such as page setup or printing a document, you need to install a printer. do you want to install a printer now?", kveikja á print spooler service-inu
 
 ## When DHCP Client stops, what other services will also be stopped? IP helper, Win HTTP web proxy Auto-Discovery Service og Network Location Awarness
 
@@ -208,7 +205,7 @@
 ## What does the column farthest to the right show? fjölda lausra megabæta
 
 
- #11.3.2.7 Lab - System Utilities
+# 11.3.2.7 Lab - System Utilities
 
 ## What was the path you use to navigate to the Event Viewer? manigement tools\computer management(local)\system tools\event viewer
 
