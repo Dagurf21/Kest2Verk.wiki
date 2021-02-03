@@ -19,9 +19,7 @@
 
 # 3.1.2.7 Lab - Install Third-Party Software in Windows
 
-## What is the default installation location for Packet Tracer?
-
-## C:/progranfiles/Cisco packet tracer 7.3.1/ 
+## What is the default installation location for Packet Tracer? C:/progranfiles/Cisco packet tracer 7.3.1/ 
 
 ## Why does Microsoft recommend using Uninstall or change a program to remove an installed application? vegna þess að windows eyðir þá öllum tengdum skrám sem geta verið staðsettar annar staðar.
 
@@ -84,7 +82,7 @@
 
 ## What is the complete path to Folder3? C:\Users\notandi\Desktop\folder1\folder2
  
-## In Windows 8.x and 10, which directories are listed under Folders?
+## In Windows 8.x and 10, which directories are listed under Folders? n/a
  
 ## What happened? Why would you want to do this? það pinnast undir quick accsess, til að komast fjlótar í möpunna
 
@@ -283,8 +281,8 @@
 | md       | býr til nýja möppu                                                            |
 | tasklist | listar keyrandi processes                                                     |
 | rd       | eyðir möppu                                                                   |
-| robocopy | svipað copy en hefur fleiri möguleika                                           |
-| shutdown | slekkur á tölvunni, loggar út og fleira                                        |
+| robocopy | svipað copy en hefur fleiri möguleika                                         |
+| shutdown | slekkur á tölvunni, loggar út og fleira                                       |
 | xcopy    | getur copy-að möppu tré                                                       |
 
 ## How would you create these folders C:\Users\ITEUser\a\b\c if your current directory is C:\Users\ITEUser? mkdir a; cd a; mkdir b; cd b; mkdir c 
