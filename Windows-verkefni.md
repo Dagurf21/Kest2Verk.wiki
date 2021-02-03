@@ -196,7 +196,7 @@
 
 ## What message did you receive? How would you fix this? "befor you can preform printer related tasks such as page setup or printing a document, you need to install a printer. do you want to install a printer now?", kveikja á print spooler service-inu
 
-## When DHCP Client stops, what other services will also be stopped? IP helper, Win HTTP web proxy Auto-Discovery Service og Network Location Awarness
+## When DHCP Client stops, what other services will also be stopped? IP helper, Win HTTP web proxy Auto-Discovery Service og Network Location Awareness
 
 ## Why is it important to exercise care when managing services? þú gætir slögt á mikilvægum eiginleikum tölvunar 
 
@@ -207,7 +207,7 @@
 
 # 11.3.2.7 Lab - System Utilities
 
-## What was the path you use to navigate to the Event Viewer? manigement tools\computer management(local)\system tools\event viewer
+## What was the path you use to navigate to the Event Viewer? management tools\computer management(local)\system tools\event viewer
 
 ## What is the background picture? Cachedimage_1920_1080_Pos4.jpg
 
