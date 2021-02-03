@@ -14,7 +14,7 @@
 
 ## What changes, if any, have been made to the new BIOS version to fix problems? N/A
 
-## What are the instructions to update the new BIOS version? Vistaðu bius skjölin á usb disk, restartaðu tölfuni og ýttu á f6 og runnaðu “instant flash”
+## What are the instructions to update the new BIOS version? Vistaðu bius skjölin á usb disk, restartaðu tölvunni og ýttu á f6 og keyra “instant flash”
 
 
 # 3.1.2.7 Lab - Install Third-Party Software in Windows
@@ -23,7 +23,7 @@
 
 ## C:/progranfiles/Cisco packet tracer 7.3.1/ 
 
-## Why does Microsoft recommend using Uninstall or change a program to remove an installed application? vegna þess að windows eyðir þá öllum tengdum skrám sem geta verið staðsettar annarstaðar.
+## Why does Microsoft recommend using Uninstall or change a program to remove an installed application? vegna þess að windows eyðir þá öllum tengdum skrám sem geta verið staðsettar annar staðar.
 
 
 # 10.2.1.8 Lab - Create a Partition in Windows
@@ -69,7 +69,7 @@
 
 ## List some examples of system information below: your defult browser was reset, an app defult was reset
 
-## What can you do in the Notification & actions Settings window? valið hvaða öpp meiga senda notifycations og velja hvar og hverng þau byrtast
+## What can you do in the Notification & actions Settings window? valið hvaða öpp mega senda tilkynningar og velja hvar og hvernig þau byrtast
 
 
 # 11.1.4.11 Lab - Working with File Explorer
@@ -144,11 +144,11 @@
 
 # 11.2.2.3 Lab - User Accounts
 
-## What is the advantage of having most users work within a Standard user account? triggir að aðrir notendur breyti ekki mikilvægum stillingum
+## What is the advantage of having most users work within a Standard user account? tryggir að aðrir notendur breyti ekki mikilvægum stillingum
 
-## For this lab, select Delete Files. What are the other options? When would you choose the other options? keep files, ef userinn innihelfdur verðmæt gögn sem maður vill eiga ennþá myndi maður velja að halda þeim
+## For this lab, select Delete Files. What are the other options? When would you choose the other options? keep files, ef notandinn inniheldur verðmæt gögn sem maður vill eiga ennþá myndi maður velja að halda þeim
 
-## Why is it important to protect all accounts with strong passwords? vegna þess að ef komið er upp um eitt lykilorð er hægt að komast inn í aðra usera á tölfunni og jafnvel inn á allt kerfið.
+## Why is it important to protect all accounts with strong passwords? vegna þess að ef komið er upp um eitt lykilorð er hægt að komast inn í aðra notenda á tölvunni og jafnvel inn á allt kerfið.
  
 ## Why would you create a user with Standard privileges? fyrir notanda sem ætti ekki að hafa aðgang að viðkvæmum stillingum.
  
@@ -165,7 +165,7 @@
 
 ## What Drive [Volume Label] contains the paging file? D:
 
-## Why would you ever change the default virtual memory page file settings in Windows? t.d. ef maður vill stækka plássið sem tölfan getur notað sem virtual ram
+## Why would you ever change the default virtual memory page file settings in Windows? t.d. ef maður vill stækka plássið sem tölvan getur notað sem virtual ram
 
 
 # 11.2.6.2 Lab - Use Device Manager
@@ -198,7 +198,7 @@
 
 ## When DHCP Client stops, what other services will also be stopped? IP helper, Win HTTP web proxy Auto-Discovery Service og Network Location Awarness
 
-## Why is it important to exercise care when managing services? þú gætir slögt á mikilvægum eiginleikum tölfunar 
+## Why is it important to exercise care when managing services? þú gætir slögt á mikilvægum eiginleikum tölvunar 
 
 ## What is the full path name to the example file name? C:\PerfLogs\DESKTOP-4N3Q8RK_20210127-000001\DataCollector01.csv
 
@@ -223,7 +223,7 @@
 
 ## What is the color of the desktop? rauður
 
-## Why would it be beneficial to add snap-ins to the mmc that are for other computers on the network? af því að þá getur þú stjornað öllum tölfunum frá einni
+## Why would it be beneficial to add snap-ins to the mmc that are for other computers on the network? af því að þá getur þú stjórnað öllum tölvunum frá einni
 
 ## After restarting the computer, why was the desktop color changed? af því að það checkar ekki á hvort að það hafi breyst fyrr en við restörtum
 
@@ -260,9 +260,9 @@
 
 ## What information is listed on these extra tabs? nan
 
-## Why would it be beneficial to turn off a service in the system configuration? 
+## Why would it be beneficial to turn off a service in the system configuration? ef það er að valda vandamálum t.d. hægja svakalega á tölvunni að ástæðulausu
 
-## When would you use the startup tab of the system configuration tool?
+## When would you use the startup tab of the system configuration tool? til þess 
 
 
 # 11.4.1.5 Lab - Work in the Windows Command Shell
@@ -272,19 +272,19 @@
 | skipun   | Virkni                                                                        |
 |----------|-------------------------------------------------------------------------------|
 | cd       | breytir current Directory, eða hvaðan command keyrir                          |
-| chkdsk   | fer yfir disk og finnur errors, með áhveðnum stillingum lagar það villur líka |
+| chkdsk   | fer yfir disk og finnur errors, með ákveðnum stillingum lagar það villur líka |
 | copy     | copy-ar fæla frá einum stað til annars                                        |
 | del      | eyðir dælum                                                                   |
 | dir      | skrifar lista fæla og undir-mappna                                            |
-| diskpart | stjórnar drifum tölfunar                                                      |
+| diskpart | stjórnar drifum tölkunar                                                      |
 | exit     | exitar commad gluggan                                                         |
 | format   | formattar disk                                                                |
 | gpresult | sínir upplýsingar um group policy                                             |
 | md       | býr til nýja möppu                                                            |
 | tasklist | listar keyrandi processes                                                     |
 | rd       | eyðir möppu                                                                   |
-| robocopy | svipað copy en heur fleyri möguleka                                           |
-| shutdown | slekkur á tölfuni, loggar út og fleira                                        |
+| robocopy | svipað copy en hefur fleiri möguleika                                           |
+| shutdown | slekkur á tölvunni, loggar út og fleira                                        |
 | xcopy    | getur copy-að möppu tré                                                       |
 
 ## How would you create these folders C:\Users\ITEUser\a\b\c if your current directory is C:\Users\ITEUser? mkdir a; cd a; mkdir b; cd b; mkdir c 
@@ -316,9 +316,9 @@
 
 ## What option allows you to copy all the files and directories, including the empty directories? xcopy ..\ITEfolder1 /E
 
-## Were you able to delete the directory? Explain. yebs..
+## Were you able to delete the directory? Explain. já, við gátum eitt henni
 
-## What are the advantages of using CLI vs. GUI? GUI kerfi eru oft hægvirkari og það er auðvelt að búa til skriptur til að flíta fyrir manni þegar maður notar CLI, það þarf minna minni fyrir CLI
+## What are the advantages of using CLI vs. GUI? GUI kerfi eru oft hægvirkari og það er auðvelt að búa til skriptur til að flýta fyrir manni þegar maður notar CLI, það þarf minna minni fyrir CLI
 
 ## What is the option to fix errors on the drive? /F
 
