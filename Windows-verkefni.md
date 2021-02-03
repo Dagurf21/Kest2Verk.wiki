@@ -173,7 +173,7 @@
 ## What information is listed in the Device Manager window? Why would you use it? listað öllum tengdum vélbúnað og driveum. þú notar þennan glugga til að uppfæra drivera.
 
 ## Browse through the menus displayed at the top of the Device Manager window. How would you install
-## driver software for an older device that may not be automatically recognized by the Windows operating system? þá væri hægt að finna tækið á netinu og ## finna þar nýja driverinn
+## driver software for an older device that may not be automatically recognized by the Windows operating system? þá væri hægt að finna tækið á netinu og finna þar nýja driverinn
 
 ## What additional information does Driver Details provide? driver provider, driver date, driver version, digital signer
 
