@@ -360,3 +360,61 @@
 ## What command would you use to abort the shutdown? shutdown /a
 
 ## When does the password expire? 17 mars 2021
+
+# 11.5.2.4 Lab - Share Resources
+
+## What is the name of your computer? DESKTOP-4N3Q8RK
+
+## What is the name of your partner’s computer and shared folder from your partner? DESKTOP-N9P3PAB AFolder
+
+## Can you open the Brief file? já
+
+## Can you delete the Brief file? What happens? neibb, við erum ekki með admin permission
+
+## What are the default permissions? everyone, read
+
+## What needs to be changed to allow any remote users to make changes in the ShareXX folder? ekkert
+
+## Can you open the Brief file? já
+
+## Can you delete the Brief file? What happens? já, hún hvarf báðu megin
+
+## What can you do to assign a drive letter to your partner’s shared folder? hægri smella, map network drive, finish
+# 11.5.6.2 Lab - Windows Remote Desktop and Assistance
+
+## Record the name of this computer: DESKTOP-4N3Q8RK
+
+## What is the current Remote Desktop Port? 3389
+
+## What CLI command would you use to get the IP address? ipconfig
+
+## Username: UwULord69
+
+## Password: kitten
+
+## What is the default amount of time remote assistance invitations remain open? 6 klukkutímar
+
+## What are the ways to send an invitation to a trusted person with Remote Assistance? fer í remote assistance, ýtir á select users og svo add
+
+## What type of scenarios are most appropriate for Remote Assistance in contrast with Remote Desktop? t.d. þegar það er verið að hlaða nyður einhverju forriti sem þarf sérstakt login. 
+
+## How many simultaneous users can access a Windows computer at a single time? 10
+
+## What type of security components are implemented with Windows Remote Desktop? dulkóðað samband milli tölvana
+
+## How could remote desktop be used as a beneficial technology in the workplace? t.d. þegar það er verið að hlaða nyður einhverju forriti sem þarf sérstakt login. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
