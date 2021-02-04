@@ -396,25 +396,10 @@
 
 ## What are the ways to send an invitation to a trusted person with Remote Assistance? fer í remote assistance, ýtir á select users og svo add
 
-## What type of scenarios are most appropriate for Remote Assistance in contrast with Remote Desktop? t.d. þegar það er verið að hlaða nyður einhverju forriti sem þarf sérstakt login. 
+## What type of scenarios are most appropriate for Remote Assistance in contrast with Remote Desktop? t.d. þegar það er verið að hlaða niður einhverju forriti sem þarf sérstakt login. 
 
 ## How many simultaneous users can access a Windows computer at a single time? 10
 
-## What type of security components are implemented with Windows Remote Desktop? dulkóðað samband milli tölvana
+## What type of security components are implemented with Windows Remote Desktop? dulkóðað samband milli tölvanna
 
 ## How could remote desktop be used as a beneficial technology in the workplace? t.d. þegar það er verið að hlaða nyður einhverju forriti sem þarf sérstakt login. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
